@@ -49,6 +49,11 @@ TaskFlow/
 ├── .gitignore
 └── README.md
 ```
+<img width="935" height="431" alt="Screenshot 2026-12-09 182458" src="https://github.com/user-attachments/assets/997f7b20-7522-4d95-ae7d-89d2c90370db" />
+
+<img width="940" height="469" alt="Screenshot 2026-12-09 182513" src="https://github.com/user-attachments/assets/8b18e92a-5459-4cbb-b247-acad61f0e55a" />
+
+
 
 ## ⚙️ Getting Started
 
