@@ -1,0 +1,101 @@
+# TaskFlow — MERN Stack Todo App
+
+A simple and responsive Todo List application built using the MERN stack. TaskFlow helps users manage daily tasks, track their progress, and stay organized through a clean dashboard.
+
+## 🚀 Features
+
+- Add new tasks
+- View all tasks
+- Mark tasks as completed or pending
+- Delete tasks
+- Filter tasks by All, Pending, and Completed
+- Dashboard with task statistics
+- Progress tracking
+- Responsive user interface
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- React.js
+- CSS
+- Axios
+- Vite
+
+**Backend**
+- Node.js
+- Express.js
+- Mongoose
+
+**Database**
+- MongoDB Atlas
+
+## 📁 Project Structure
+
+```text
+TaskFlow/
+├── backend/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
+│   └── package.json
+│
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   └── main.jsx
+│   └── package.json
+│
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/saivignesh-web/To-do-list.git
+```
+
+### 2. Set up the backend
+
+```bash
+cd To-do-list/backend
+npm install
+```
+
+Create a `.env` file inside the `backend` folder:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+```
+
+Start the backend:
+
+```bash
+npm run dev
+```
+
+### 3. Set up the frontend
+
+Open another terminal:
+
+```bash
+cd To-do-list/frontend
+npm install
+npm install axios
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+## 🔗 API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/todos` | Get all tasks |
+| POST | `/api/todos` | Create a task |
+| PUT | `/api/todos/:id` | Update task status |
+| DELETE | `/api/todos/:id` | Delete a task |
