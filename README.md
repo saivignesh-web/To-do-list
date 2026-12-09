@@ -2,7 +2,7 @@
 
 A simple and responsive Todo List application built using the MERN stack. TaskFlow helps users manage daily tasks, track their progress, and stay organized through a clean dashboard.
 
-## 🚀 Features
+>>> Features
 
 - Add new tasks
 - View all tasks
